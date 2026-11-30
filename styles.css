@@ -119,6 +119,7 @@ section[id] { scroll-margin-top: 88px; }
   line-height: 1.5;
 }
 .affiliations sup { margin-inline: 0 .32em; }
+.affiliations .corresponding-author { flex-basis: 100%; }
 .resources { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 .button {
   display: inline-flex;
