@@ -1,3 +1,19 @@
+@font-face {
+  font-family: "Google Sans";
+  src: url("assets/fonts/google-sans-latin.woff2") format("woff2");
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: block;
+}
+
+@font-face {
+  font-family: "Noto Sans";
+  src: url("assets/fonts/noto-sans-latin.woff2") format("woff2");
+  font-weight: 400 800;
+  font-style: normal;
+  font-display: block;
+}
+
 :root {
   color-scheme: light;
   --ink: #11182e;
